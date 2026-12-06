@@ -27,7 +27,7 @@ Documentation, configuration files, and scripts for my self-hosted Ubuntu home s
 | # | Project | Focus Area | Key Technologies |
 | :--- | :--- | :--- | :--- |
 | 01 | [Automated Ubuntu Server CIS Hardening](./ubuntu-cis-hardening.md) | Host Hardening & Auditing | `ufw`, `ssh`, `auditd`, `aide`, `lynis` |
-| 02 | [Suricata IDS + CrowdSec IPS](./suricata-crowdsec-ids) | Network Detection & Automated Blocking | `suricata`, `crowdsec`, `nftables`, `jq` |
+| 02 | [Suricata IDS + CrowdSec IPS](./suricata-crowdsec-ids.md) | Network Detection & Automated Blocking | `suricata`, `crowdsec`, `nftables`, `jq` |
 
 ### [01. Automated Ubuntu Server CIS Hardening (Ansible + Lynis)](./ubuntu-cis-hardening.md)
 * **Overview:** Automated CIS-aligned security hardening orchestrated from a Kali Linux control node against an Ubuntu 26.04 server.
