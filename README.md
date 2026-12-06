@@ -22,10 +22,19 @@ Documentation, configuration files, and scripts for my self-hosted Ubuntu home s
 * **External Tunneling:** [playit.gg](https://playit.gg) agent for public game server access without router port forwarding or exposing home IP
 * **Remote VPN Access:** Self-hosted bare-metal WireGuard VPN for encrypted remote administration (SSH & AMP Panel)
 * **Network Documentation:** See [NETWORKING.md](./NETWORKING.md) for full WireGuard and `playit.gg` configuration details
-  
 ## Security & Hardening Projects
 
-### [Automated Ubuntu Server CIS Hardening (Ansible + Lynis)](./ubuntu-cis-hardening.md/)
+| # | Project | Focus Area | Key Technologies |
+| :--- | :--- | :--- | :--- |
+| 01 | [Automated Ubuntu Server CIS Hardening](./ubuntu-cis-hardening.md) | Host Hardening & Auditing | `ufw`, `ssh`, `auditd`, `aide`, `lynis` |
+| 02 | [Suricata IDS + CrowdSec IPS](./suricata-crowdsec-ids) | Network Detection & Automated Blocking | `suricata`, `crowdsec`, `nftables`, `jq` |
+
+### [01. Automated Ubuntu Server CIS Hardening (Ansible + Lynis)](./ubuntu-cis-hardening.md)
 * **Overview:** Automated CIS-aligned security hardening orchestrated from a Kali Linux control node against an Ubuntu 26.04 server.
-* **Key Controls:** Deployed `fail2ban`, `auditd`, `aide` (File Integrity Monitoring), hardened `sshd_config`, restricted cron/sudoers permissions, and applied `sysctl` kernel protections while preserving active tunnel routing.
-* **Result:** Increased Lynis Hardening Index from **56** to **74** (+32.1%).
+* **Key Controls:** Deployed `auditd`, `fail2ban`, `aide` (file integrity monitoring), hardened `sshd_config`, restricted cron/sudoers permissions, and applied `sysctl` kernel protections while preserving active tunnel routing.
+* **Result:** Increased Lynis Hardening Index from **58** to **70** (+12.1%).
+
+### [02. Network Intrusion Detection & Automated Blocking (Suricata + CrowdSec)](./suricata-crowdsec-ids)
+* **Overview:** Real-time packet inspection and automated kernel-level threat mitigation on physical interface `eno1`.
+* **Key Controls:** Configured **Suricata 8.0.8** (`af-packet` mode) with Emerging Threats rules feeding `eve.json` alerts into **CrowdSec**, paired with custom LAN/WireGuard CIDR whitelisting and **`crowdsec-firewall-bouncer-nftables`**.
+* **Result:** Resolved LAPI port collisions alongside hosted game services and validated end-to-end detection (`ET USER_AGENTS`) and automated `nftables` set injection.
