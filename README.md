@@ -43,5 +43,5 @@ Documentation, configuration files, and scripts for my self-hosted Ubuntu home s
 
 To build hands-on Blue Team detection and response capabilities, this home server runs an integrated **IDS/IPS and SIEM pipeline**:
 
-* **[02 - Intrusion Detection & Automated Firewall Blocking (Suricata + CrowdSec)](./02-suricata-crowdsec-ips.md):** Real-time network packet inspection paired with automated behavioral log analysis and kernel-level `nftables` IP banning. Validated against simulated Nmap SYN reconnaissance from an isolated Kali Linux VM.
-* **[03 - Centralized SIEM & Log Monitoring (Wazuh)](./03-wazuh-siem-soc.md):** Self-hosted Wazuh SIEM stack (Manager, Indexer, and Dashboard) deployed via Docker Compose. Aggregates Suricata JSON intrusion alerts, CrowdSec ban decisions, and Ubuntu host telemetry into a centralized threat-hunting dashboard.
+* **[02 - Intrusion Detection & Automated Firewall Blocking (Suricata + CrowdSec)](suricata-crowdsec-ips.md):** Real-time network packet inspection paired with automated behavioral log analysis and kernel-level `nftables` IP banning. Validated against simulated Nmap SYN reconnaissance from an isolated Kali Linux VM.
+* **[03 - Centralized SIEM & Log Monitoring (Wazuh)](wazuh-siem-soc.md):** Self-hosted Wazuh SIEM stack (Manager, Indexer, and Dashboard) deployed via Docker Compose. Aggregates Suricata JSON intrusion alerts, CrowdSec ban decisions, and Ubuntu host telemetry into a centralized threat-hunting dashboard.
