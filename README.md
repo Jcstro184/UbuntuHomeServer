@@ -22,8 +22,8 @@ Documentation, configuration files, and scripts for my self-hosted Ubuntu home s
 
 **Security & SIEM Stack:**
 
-* **Wazuh SIEM (Docker):** Centralized security event management, threat hunting, and log dashboard (`wazuh.manager`, `wazuh.indexer`, and `wazuh.dashboard`) — See [03-wazuh-siem-soc/README.md](./03-wazuh-siem-soc/README.md)
-* **Suricata IDS & CrowdSec IPS:** Real-time network packet inspection (`eno1`) paired with automated behavioral threat blocking — See [02-suricata-crowdsec-ips/README.md](./02-suricata-crowdsec-ips/README.md)
+* **Wazuh SIEM (Docker):** Centralized security event management, threat hunting, and log dashboard (`wazuh.manager`, `wazuh.indexer`, and `wazuh.dashboard`) — See [03-wazuh-siem-soc/README.md](./wazuh-siem-soc.md)
+* **Suricata IDS & CrowdSec IPS:** Real-time network packet inspection (`eno1`) paired with automated behavioral threat blocking — See [02-suricata-crowdsec-ips.md](./suricata-crowdsec-ips.md)
 
 ## Setup & Maintenance
 
