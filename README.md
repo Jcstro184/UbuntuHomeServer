@@ -38,3 +38,10 @@ Documentation, configuration files, and scripts for my self-hosted Ubuntu home s
 * **Overview:** Real-time packet inspection and automated kernel-level threat mitigation on physical interface `eno1`.
 * **Key Controls:** Configured **Suricata 8.0.8** (`af-packet` mode) with Emerging Threats rules feeding `eve.json` alerts into **CrowdSec**, paired with custom LAN/WireGuard CIDR whitelisting and **`crowdsec-firewall-bouncer-nftables`**.
 * **Result:** Resolved LAPI port collisions alongside hosted game services and validated end-to-end detection (`ET USER_AGENTS`) and automated `nftables` set injection.
+
+## 🛡️ Security Operations & Defense Stack
+
+To build hands-on Blue Team detection and response capabilities, this home server runs an integrated **IDS/IPS and SIEM pipeline**:
+
+* **[02 - Intrusion Detection & Automated Firewall Blocking (Suricata + CrowdSec)](./02-suricata-crowdsec-ips/README.md):** Real-time network packet inspection paired with automated behavioral log analysis and kernel-level `nftables` IP banning. Validated against simulated Nmap SYN reconnaissance from an isolated Kali Linux VM.
+* **[03 - Centralized SIEM & Log Monitoring (Wazuh)](./03-wazuh-siem-soc/README.md):** Self-hosted Wazuh SIEM stack (Manager, Indexer, and Dashboard) deployed via Docker Compose. Aggregates Suricata JSON intrusion alerts, CrowdSec ban decisions, and Ubuntu host telemetry into a centralized threat-hunting dashboard.
