@@ -1,4 +1,4 @@
-# Ubuntu Home Server
+# Ubuntu Home Server + Cybersecurity Homelab
 
 Documentation, configuration files, and scripts for my self-hosted Ubuntu home server.
 
