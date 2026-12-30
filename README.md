@@ -34,7 +34,7 @@ Documentation, configuration files, and scripts for my self-hosted Ubuntu home s
 * **Key Controls:** Deployed `auditd`, `fail2ban`, `aide` (file integrity monitoring), hardened `sshd_config`, restricted cron/sudoers permissions, and applied `sysctl` kernel protections while preserving active tunnel routing.
 * **Result:** Increased Lynis Hardening Index from **58** to **70** (+12.1%).
 
-### [02. Network Intrusion Detection & Automated Blocking (Suricata + CrowdSec)](./suricata-crowdsec-ids)
+### [02. Network Intrusion Detection & Automated Blocking (Suricata + CrowdSec)](./suricata-crowdsec-ids.md)
 * **Overview:** Real-time packet inspection and automated kernel-level threat mitigation on physical interface `eno1`.
 * **Key Controls:** Configured **Suricata 8.0.8** (`af-packet` mode) with Emerging Threats rules feeding `eve.json` alerts into **CrowdSec**, paired with custom LAN/WireGuard CIDR whitelisting and **`crowdsec-firewall-bouncer-nftables`**.
 * **Result:** Resolved LAPI port collisions alongside hosted game services and validated end-to-end detection (`ET USER_AGENTS`) and automated `nftables` set injection.
